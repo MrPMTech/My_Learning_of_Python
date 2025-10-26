@@ -1,0 +1,6 @@
+hrs = input("Enter Hours(numerical value):")
+hours = float(hrs)
+r = input("Enter pay per hour(numerical value):")
+rate = float(r)
+Pay = (hours*rate)
+print(Pay)
